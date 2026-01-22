@@ -12,8 +12,7 @@ export default function FilterBar({ filterCategory, onChangeFilter, totalAmount 
         <option value="Food">Food</option>
         <option value="Travel">Travel</option>
         <option value="Shopping">Shopping</option>
-        <option value="Bills">Bills</option>
-        <option value="Others">Others</option>
+        <option value="Clothes">Bills</option>
       </select>
 
       <h3>Total Spent: ₹{totalAmount}</h3>
